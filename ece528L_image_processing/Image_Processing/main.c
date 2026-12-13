@@ -47,6 +47,7 @@
 #include "inc/ST7735.h"
 #include "inc/cat.h"
 #include "inc/Edge_Detection.h"
+#include "inc/pikachu.h"
 
 // Values returned by Get_Buttons_Status() (the buttons are active low)
 #define S1_PRESSED          0x10    // P1.1 pressed, P1.4 not pressed
