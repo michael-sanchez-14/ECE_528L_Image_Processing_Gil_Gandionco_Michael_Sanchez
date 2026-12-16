@@ -26,17 +26,15 @@ For this lab we used the following components:
 ## Analysis and Results:
 For this Lab we did not have to write code for the procedure section, instead we followed the directions. Doing so lead to us being able to see an image on the LCD. Whenever we pressed the S1 button the original image appeared, while when S2 was pressed the edge detection version of the image was shown.
 
-Moving on to the task, there were two parts. The first task asked us to include the pikachu image when we click the S1 button, meaning when S1 is pressed the Cat would appear then pressing it again would result in the pikachu image. The S2 button would remain the same and turn the current image into the edge detection image.
+Moving on to the task, there were two parts. The first task asked us to include the pikachu image when we click the S1 button, meaning when S1 is pressed the Cat would appear then pressing it again would result in the pikachu image. The S2 button would remain the same and turn the current image into the edge detection image. After doing this we updated this task so that if button S2 was pressed it would change to show the edges and if pressed again it would show a new screen that printed our Name in the top half and our favorite color in the bottom half. To do this we implemented a given function called Display_Name_And_Color().
 
 ## Known Issues or Limitations
 No known issues or limitations.
 
 ## Author Contribution
 * Michael Sanchez
-    * 
-    * 
+    * Worked on the Tasks
 * Gil Gandionco 
-    * 
     * 
 ## References
 
