@@ -35,7 +35,7 @@ No known issues or limitations.
 * Michael Sanchez
     * Worked on the Tasks
 * Gil Gandionco 
-    * 
+    * Verified the tasks worked
 ## References
 
 * MSP432P4xx SimpleLink™ Microcontrollers
