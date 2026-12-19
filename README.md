@@ -13,20 +13,39 @@ The `img` folder contains the source images (`cat.jpg` and `pikachu.png`). They 
 `cat` and `pikachu` arrays in the CCS project using `tools/image_to_st7735.py`.
 
 ## Overview
-Our final lab introduces us to the ST7735R, a TFT LCD screen. The purpose of this lab is to use SPI to communicate with the TFT LCD screen in order to transmit signals that display messages and images. The ST7735R is an adafruit product, it can display up to 18 bit color and is a 128 x 160 pixel display. The driver we utilize in this lab only sends a 16 bit color through SPI.
+The introduces the ST7735R TFT LCD screen. The lab focuses on implementing Serial Peripheral Interface (SPI) communication protocol to allow the MSP432 to communicate with the ST7735R. The EUSCI_A3 module is configured to SPI mode so the MSP432 can trasmit commands and pixel data to the LCD screen. The LCD screen is configurede to display messages and images.
+
+The LCD screen is an adafruit product that can display up to 18 bit color and is a 128 x 160 pixel display.
+
+The colored image is stored in the flash memory of the MSP432 as an array of 16-bit pixels and displayed on the LCD.
+
+The lab also uses the Sobel edge detection algorithm to identify edges within an image. The image is converted to grayscale and identifies edges by scanning for sharp jumps in brightness between two neighboring pixels. 
 
 ## Components Used:
-For this lab we used the following components:
-* User LEDs of the TI MSP432 LaunchPad
 * MSP432 LaunchPad
+* USB-A to Micro-USB Cable
+* breadboard
 * USB-A to Micro-USB cable
 * Jumper Wires (8)
 * 1.8" Color TFT LCD Display(ST7735R)
 
 ## Analysis and Results:
-For this Lab we did not have to write code for the procedure section, instead we followed the directions. Doing so lead to us being able to see an image on the LCD. Whenever we pressed the S1 button the original image appeared, while when S2 was pressed the edge detection version of the image was shown.
 
-Moving on to the task, there were two parts. The first task asked us to include the pikachu image when we click the S1 button, meaning when S1 is pressed the Cat would appear then pressing it again would result in the pikachu image. The S2 button would remain the same and turn the current image into the edge detection image. After doing this we updated this task so that if button S2 was pressed it would change to show the edges and if pressed again it would show a new screen that printed our Name in the top half and our favorite color in the bottom half. To do this we implemented a given function called Display_Name_And_Color().
+The lab involved initializing eUsci-a module for SPI communication with the LCD through the EUSCI_A3_SPI_Init function.
+
+The main function intialized the LCD and ran three LCD tests. It also applied the Sobel edge detection algorithm to the cat image.
+
+The first test was a character test that displayed the text, "charTest" in four different sizes with each character in different colors.
+
+The second test was a graphics test that displayed a cubic and linear function.
+
+Lastly, the third test was a shapes test that had eight color bars. It also displayed a white border around the screen and a fan of green lines. At the bottom consist of a red circle, yellow circle and a blue square.
+
+After the tests, the cat image was displayed with the label, "Current: Original" at the top of the screen. When the S2 button is pressed on the MSP432, the edge-dtected image is displayed with the label "Current: Edges." The edges are highlight in white while the non-edges appear dark. The user could press S1 button to display the original image again.
+
+The task for the lab involved two parts. The first task was to include the pikachu image when pressing the S1 button. The user can cycle through the images, cat and pikachu. When S1 is pressed, the cat would be displayed and pressing it once again would display the pikachu image. The S2 button retained the same functionality and turned the current image into the edge detected image. 
+
+The next task was to update button S2 that if button S2 was pressed, it would show the edge detected image. However, when pressed again, it would show a new screen that printed our name in the top half and our favorite color in the bottom half. The function, Display_Name_And_Color(), was called to execute this feature.
 
 ## Known Issues or Limitations
 No known issues or limitations.
